@@ -1,0 +1,73 @@
+<style>
+    @font-face {
+        font-family: 'nohemi-3qocai';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/91974386-99f2-486b-9be9-c4dc0651a20b/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/3c9fd295-98a8-4b83-a424-805bc65c5c95/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'haniva-1h6y82';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/1b1ba17e-8a7d-4b5d-af94-d42d6d84b397/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/3811770f-8304-4595-b9b2-aa4f0193519b/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/ca8a0c47-698e-4d2a-84f2-b6bec723df2a/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'working-1sjdck';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/bac42d76-51a4-4cd7-8225-718e743fe61d/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/e3347ae2-a2ed-403e-8b92-b14c47962939/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/06098224-3d7d-40ab-8df7-0156cdd13d7e/font.woff2') format('woff2');
+    }
+
+    @font-face {
+        font-family: 'plus-jakarta-sans-rdo6u5';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/65ed134dfbe576063126c3e6/assets/e25aa9a2-bffb-42a2-9060-7a332b322837/font.woff2') format('woff2');
+    }
+    </style>
